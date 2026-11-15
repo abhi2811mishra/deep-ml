@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-13T18:35:22.269Z",
+  "generated_at": "2026-11-15T19:53:52.796Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -650,6 +650,19 @@
       "last_pushed_at": "2026-11-13T18:35:22.124Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:108": {
+      "kind": "problem",
+      "id": "108",
+      "title": "Measure Disorder in Apple Colors",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/108",
+      "path": "problems/0108-measure-disorder-in-apple-colors",
+      "first_solved_at": "2026-11-15T19:53:52.208Z",
+      "last_pushed_at": "2026-11-15T19:53:52.208Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
