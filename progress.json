@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T16:58:21.090Z",
+  "generated_at": "2026-12-17T17:00:36.981Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -726,6 +726,19 @@
       "path": "problems/0102-implement-the-swish-activation-function",
       "first_solved_at": "2026-12-17T16:58:20.411Z",
       "last_pushed_at": "2026-12-17T16:58:20.411Z",
+      "language": "python",
+      "lines": 14
+    },
+    "problem:99": {
+      "kind": "problem",
+      "id": "99",
+      "title": "Implement the Softplus Activation Function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/99",
+      "path": "problems/0099-implement-the-softplus-activation-function",
+      "first_solved_at": "2026-12-17T17:00:36.168Z",
+      "last_pushed_at": "2026-12-17T17:00:36.168Z",
       "language": "python",
       "lines": 14
     }
