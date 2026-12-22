@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:41:49.883Z",
+  "generated_at": "2026-12-22T16:23:07.319Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -819,6 +819,19 @@
       "last_pushed_at": "2026-12-22T14:41:49.054Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:143": {
+      "kind": "problem",
+      "id": "143",
+      "title": "Instance Normalization (IN) Implementation",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/143",
+      "path": "problems/0143-instance-normalization-in-implementation",
+      "first_solved_at": "2026-12-22T16:23:06.426Z",
+      "last_pushed_at": "2026-12-22T16:23:06.426Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
