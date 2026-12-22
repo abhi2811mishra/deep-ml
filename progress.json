@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:36:05.477Z",
+  "generated_at": "2026-12-22T14:41:49.883Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -806,6 +806,19 @@
       "last_pushed_at": "2026-12-18T17:36:05.030Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:135": {
+      "kind": "problem",
+      "id": "135",
+      "title": "Implement Early Stopping Based on Validation Loss",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/135",
+      "path": "problems/0135-implement-early-stopping-based-on-validation-loss",
+      "first_solved_at": "2026-12-22T14:41:49.054Z",
+      "last_pushed_at": "2026-12-22T14:41:49.054Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
