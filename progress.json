@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:00:57.845Z",
+  "generated_at": "2027-01-02T17:22:42.907Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -975,6 +975,19 @@
       "last_pushed_at": "2027-01-01T17:00:57.155Z",
       "language": "python",
       "lines": 20
+    },
+    "problem:131": {
+      "kind": "problem",
+      "id": "131",
+      "title": "Implement Efficient Sparse Window Attention",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/131",
+      "path": "problems/0131-implement-efficient-sparse-window-attention",
+      "first_solved_at": "2027-01-02T17:22:42.312Z",
+      "last_pushed_at": "2027-01-02T17:22:42.312Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
